@@ -23,4 +23,4 @@
 * File Attachments
 Users will be able to attached files to tasks they own or are assigned to via the task detail view. These files will be able to be downloaded or removed.
 * Friend / Friend Requests
-#### Logged in user can send friend request if they have the link and user can accept / decline friend request
+ Logged in user can send friend request if they have the link and user can accept / decline friend request
