@@ -11,9 +11,9 @@
 * Login user can view a summary of their project along with its tasks.
 * Users(must Owner) are able to assign team members to projects.(optional)
 ## Tasks(CRUD)
-*Users can create tasks within sections of their projects, with a title, description, due date, assignment, and priority tags.
-*Project/Task owners can edit and delete a task.
-*Users can mark tasks status.
+* Users can create tasks within sections of their projects, with a title, description, due date, assignment, and priority tags.
+* Project/Task owners can edit and delete a task.
+* Users can mark tasks status.
 ## Comments 
 * Users associated with a specific project can comment on project tasks once within the task detail view.(will do later)
 * Users will be able to edit their own comment from the task detail view by clicking on a button within the comment , as well as delete their comment.(will do later)
