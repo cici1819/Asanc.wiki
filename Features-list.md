@@ -7,7 +7,7 @@
 ## Projects (CRUD)
 * User( must Owner) can create a new project form the sidebar in the application and add a title and description of project.
 * User( must Owner) can edit project informations.
-* User( must Owner) can delete the project.
+* User( must Owner) can delete the project, and also when you delete the project will also automatically delete any tasks or sections that belong to that project.
 * Login user can view a summary of their project along with its tasks.
 * Users(must Owner) are able to assign team members to projects.(optional)
 ## Tasks(CRUD)
