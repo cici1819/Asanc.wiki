@@ -1,6 +1,6 @@
 Welcome to the Asanc wiki!
 # [Database Schema](https://github.com/cici1819/Asanc/blob/main/png/asanc-dataSchema.png)
-# [Features List](https://github.com/cici1819/Asanc.wiki.git)
+# [Features List](https://github.com/cici1819/Asanc/wiki/Features-list)
 ### Details on the app features.
 # [Redux Store Shape]
 ### Pseudo code for the Redux store state.
