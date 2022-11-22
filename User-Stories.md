@@ -34,7 +34,7 @@
 As a Log in user with an account, I want to be able to create new projects that help me stay organized.
 * After creating the project, I want to be redirected to the project details page.
 * After creating the project, I want to be able to view the project on my dash board, and sidebar for ease of access.
-* On the project details page, I want to be able to edit the details of the project, as well as delete the project .
+* On the project details page, I want to be able to edit the details of the project,  delete the project, and also when delete the project will also automatically delete any tasks or sections that belong to that project. 
 ### Tasks
 As a log in user that is part of a project, I want to be able to create tasks to add to the project by clicking a button on the project details page.
 * I want to be able to create a task by adding a name, description, due date, and adding tags of the status and priority of the task.
