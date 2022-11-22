@@ -20,10 +20,11 @@
 ## Comments 
 * Users associated with a specific project can comment on project tasks once within the task detail view.(will do later)
 * Users will be able to edit their own comment from the task detail view by clicking on a button within the comment , as well as delete their comment.(will do later)
-## Search
-* Users will be able to search for tasks and projects from the search bar located in the permanent navigation bar.(will do later)
+
 ## Bonus Features
 * File Attachments
 Users will be able to attached files to tasks they own or are assigned to via the task detail view. These files will be able to be downloaded or removed.
 * Friend / Friend Requests
  Logged in user can send friend request if they have the link and user can accept / decline friend request
+*Search
+ Users will be able to search for tasks and projects from the search bar located in the permanent navigation bar.(will do later)
