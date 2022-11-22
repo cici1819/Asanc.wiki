@@ -17,7 +17,7 @@
 ## Comments 
 * Users associated with a specific project can comment on project tasks once within the task detail view.(will do later)
 * Users will be able to edit their own comment from the task detail view by clicking on a button within the comment , as well as delete their comment.(will do later)
-##Search
+## Search
 * Users will be able to search for tasks and projects from the search bar located in the permanent navigation bar.(will do later)
 ## Bonus Features
 * File Attachments
