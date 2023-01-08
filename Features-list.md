@@ -14,9 +14,9 @@
 * Users can create tasks within sections of their projects, with a title, description, due date, assignment, and priority tags.
 * Project/Task owners can edit and delete a task.
 * Users can mark tasks status.
-## Sections 
-* Users can organize projects by adding sections to their project (will do later)
-* Users be able to edit default sections (Backlog, Open, In Progress, Closed) as well as create new sections for their project. Sections will be edited by their name and can be deleted, deleting associated tasks.(will do later)
+## Sections (CRUD)
+* Users can organize projects by adding sections to their project
+* Users be able to edit sections  as well as create new sections for their project. Sections will be edited by their name and can be deleted, deleting associated tasks.
 ## Comments 
 * Users associated with a specific project can comment on project tasks once within the task detail view.(will do later)
 * Users will be able to edit their own comment from the task detail view by clicking on a button within the comment , as well as delete their comment.(will do later)
